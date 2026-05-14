@@ -16,7 +16,7 @@ This project is based on the roadmap challenge: https://roadmap.sh/projects/cach
 
 ### Start the proxy
 
-caching-proxy --port <port> --origin <url>
+./publish/'caching proxy'.exe --port <port> --origin <url>
 
 Example:
 
